@@ -3,6 +3,9 @@ title: Your Week's Art & Event Guide | Lower Manhattan Openings 12/1-12/5
 date: 2026-12-01T02:05:32.763Z
 description: NYC Downtown Manhattan weekday art reception listings through
   Tribeca, LES, Chinatown
+image: /images/nicodim1203.jpg
+tags: nyc art openings, lower manhattan art receptions, lower east side (les)
+  art, tribeca, soho, noho, west village art shows  
 ---
 Downtown Manhattan is buzzing with new exhibitions, gallery openings, and receptions this week, offering plenty of reasons to get out and explore the neighborhood’s ever-evolving art scene. From Tribeca and the Lower East Side to Chinatown, Two Bridges, SoHo, and the East Village, this week’s gallery circuit brings together an eclectic mix of emerging and established artists, compelling new bodies of work, and fresh perspectives across painting, sculpture, and contemporary art.
 
