@@ -1,5 +1,5 @@
 ---
-title: "Your Weekend in NYC: Art Crawl Map 12/11-12/3"
+title: "Your Weekend in NYC: Art Crawl Map 12/11-12/13"
 date: 2026-12-11T16:44:01.016Z
 description: NYC Downtown Manhattan weekday art reception listings through
   Tribeca, LES, Chinatown
