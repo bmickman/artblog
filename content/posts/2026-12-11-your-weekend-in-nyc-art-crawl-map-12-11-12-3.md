@@ -3,6 +3,9 @@ title: "Your Weekend in NYC: Art Crawl Map 12/11-12/3"
 date: 2026-12-11T16:44:01.016Z
 description: NYC Downtown Manhattan weekday art reception listings through
   Tribeca, LES, Chinatown
+image: /images/hesse1211.png
+tags: nyc art openings, lower manhattan art receptions, lower east side (les)
+  art, tribeca, soho, noho, west village art shows  
 ---
 **L﻿ower East Side | Friday**
 
