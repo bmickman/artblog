@@ -3,6 +3,9 @@ title: "Your Week in NYC: Art & Events Guide with Map 12/17-12/20"
 date: 2026-12-17T16:20:34.730Z
 description: NYC Downtown Manhattan weekday art reception listings through
   Tribeca, LES, Chinatown
+image: /images/plato1217.jpg
+tags: nyc art openings, lower manhattan art receptions, lower east side (les)
+  art, tribeca, soho, noho, west village art shows  
 ---
 It's the last big week for Lower East Side art openings, downtown gallery shows and East Village events before New York City begins to wind down for the holidays. From contemporary art exhibitions and gallery opening receptions to live performances, independent film, artist talks and neighborhood happenings, Lower Manhattan has plenty happening before the holiday slowdown. If you've been meaning to explore the LES art scene, discover new artists or catch the latest exhibitions in downtown NYC, this is the week to get out and about.
 
