@@ -3,6 +3,9 @@ title: "Your Week in NYC: New Year's Art Guide with Map 1/5-1//9"
 date: 2026-12-31T00:49:25.336Z
 description: NYC Downtown Manhattan weekday art reception listings through
   Tribeca, LES, Chinatown
+image: /images/locker0108.jpg
+tags: nyc art openings, lower manhattan art receptions, lower east side (les)
+  art, tribeca, soho, noho, west village art shows   
 ---
 This week, Lower Manhattan’s art scene offers a compelling mix of contemporary painting, photography, sculpture, drawing, and performance, with exhibitions unfolding across the Lower East Side, Two Bridges, Tribeca, and the West Village. From emerging artists and independent galleries to thoughtful group exhibitions exploring identity, intimacy, memory, and the complexities of human experience, this week’s NYC art listings invite visitors to discover the creative energy shaping downtown Manhattan.
 
