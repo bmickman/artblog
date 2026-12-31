@@ -1,5 +1,5 @@
 ---
-title: "Your Week in NYC: New Year's Art Guide with Map 1/5-1//9"
+title: "Your Week in NYC: New Year's Art Guide with Map 1/5-1/9"
 date: 2026-12-31T00:49:25.336Z
 description: NYC Downtown Manhattan weekday art reception listings through
   Tribeca, LES, Chinatown
