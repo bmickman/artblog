@@ -5,7 +5,7 @@ description: NYC Downtown Manhattan weekday art reception listings through
   Tribeca, LES, Chinatown
 image: /images/locker0108.jpg
 tags: nyc art openings, lower manhattan art receptions, lower east side (les)
-  art, tribeca, soho, noho, west village art shows   
+  art, tribeca, soho, noho, west village art shows
 ---
 This week, Lower Manhattan’s art scene offers a compelling mix of contemporary painting, photography, sculpture, drawing, and performance, with exhibitions unfolding across the Lower East Side, Two Bridges, Tribeca, and the West Village. From emerging artists and independent galleries to thoughtful group exhibitions exploring identity, intimacy, memory, and the complexities of human experience, this week’s NYC art listings invite visitors to discover the creative energy shaping downtown Manhattan.
 
@@ -24,6 +24,10 @@ Explore this week's NYC art exhibitions, gallery openings, and contemporary art 
 **L﻿ower East Side | Thursday**
 
 [Osmos](https://www.instagram.com/osmos.online), 50 East 1st St, Gather What Remains by Shawn Theodore
+
+T﻿hursday | Soho
+
+[Fugue](https://fuguegallery.com/), 132 Mulberry St, 4C, 'One Rock' group show, 6pm-9pm
 
 **W﻿est Village | Thursday**
 
@@ -79,6 +83,12 @@ Explore this week's NYC art exhibitions, gallery openings, and contemporary art 
 
 [Westbeth Gallery](https://westbeth.org/), 55 Bethune St, Four Rooms with various artists
 
+**E﻿ast Village | Friday**
+
+[4﻿ St Marks Place](https://www.instagram.com/vin_stracq), 'No New Wave' with several artists
+
+[Half Gallery](https://halfgallery.com/), 235 E 4th St, group show
+
 **L﻿ower East Side | Friday**
 
 [Underdonk](https://www.underdonk.com/), 297 Grand St., every path resembles every other path by Matthew Logsdon
@@ -86,8 +96,6 @@ Explore this week's NYC art exhibitions, gallery openings, and contemporary art 
 [Fierman](https://fierman.nyc/), 127 Henry St, work by Robert Latchman, Taneya Lovelace, Eric Stewart
 
 [Hollis Taggart](https://www.hollistaggart.com/exhibitions/248-abstractions-in-harmony-abbott-stillman-sheila-isham/), 109 Norfolk St, Abstractions in Harmony by Abbott Stillman, Sheila Isham
-
-[Half Gallery](https://halfgallery.com/), 235 E 4th St, group show
 
 [High Noon Gallery](https://www.highnoongallery.com/exhibitions/alex-diamant/the-sky-is-full), 124 Forsyth Street, The Sky is Full by Alex Diamant
 
